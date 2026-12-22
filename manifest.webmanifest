@@ -1,0 +1,2 @@
+{"name": "Quản lý giải đấu", "short_name": "Giải đấu", "start_url": "./", "display": "standalone", "background_color": "#FBF6EC", "theme_color": "#8B5A2B", "lang": "vi",
+ "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2c1f14">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https:; frame-src https://accounts.google.com/gsi/; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://accounts.google.com/gsi/ http://localhost:* http://127.0.0.1:*; base-uri 'none'; form-action 'none'">
+<title>Quản lý giải đấu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="tran">
+<aside class="ben" id="ben" aria-label="Menu chính">
+  <div class="thuong-hieu"><div class="logo" id="logo">🛡</div><div><b id="tenHT">QUẢN LÝ GIẢI ĐẤU</b><small>Hệ thống thi đấu – tên tùy chỉnh</small></div></div>
+  <nav id="menu"></nav>
+  <div class="chan-ben" id="chanBen"></div>
+</aside>
+<div class="nen-ben" id="nenBen"></div>
+<header class="dinh">
+  <button class="mo-ben" id="moBen" aria-label="Mở menu">☰</button>
+  <div class="duong" id="duong"></div>
+  <span class="dong-bo" id="dongBo" title="Trạng thái đồng bộ với Google Sheets">Đã đồng bộ Google Sheets</span>
+  <a class="nut-hd khong-in" id="nutHD" href="huong-dan.html" target="_blank" rel="noopener" title="Hướng dẫn cho màn hình này" aria-label="Hướng dẫn cho màn hình này">?</a>
+  <a class="ai an" id="ai" href="#/tai-khoan"><i>Q</i><span>Quản trị<small>Toàn quyền</small></span></a>
+</header>
+<nav class="thanh-buoc an" id="thanhBuoc" aria-label="Quy trình giải 9 bước"></nav>
+<main class="noi" id="noi"></main>
+<script defer src="js/qr.js"></script>
+<script defer src="js/xlsx.js"></script>
+<script defer src="js/mau-dk.js"></script>
+<script defer src="js/chung.js"></script>
+<script defer src="js/sodo.js"></script>
+<script defer src="js/khung.js"></script>
+<script defer src="js/man-giai.js"></script>
+<script defer src="js/man-btc.js"></script>
+<script defer src="js/man-lich.js"></script>
+<script defer src="js/man-qt.js"></script>
+<script defer src="js/man-dk.js"></script>
+<script defer src="js/cong-khai.js"></script>
+<script defer src="js/dang-ky.js"></script>
+</body>
+</html>
