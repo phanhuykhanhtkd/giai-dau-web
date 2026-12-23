@@ -1,7 +1,7 @@
 /* Chế độ ngoại tuyến: lưu sẵn các tệp của trang (HTML/CSS/JS) để mở được khi mất mạng.
  * Dữ liệu giải KHÔNG lưu ở đây (luôn hỏi Apps Script; bản gần nhất lưu trong localStorage của từng trang). */
-const BAN = 'gd-web-2.8.0';
-const TEP = ['./', 'index.html', 'css/app.css', 'js/qr.js', 'js/xlsx.js', 'js/mau-dk.js', 'js/chung.js', 'js/sodo.js', 'js/khung.js', 'js/man-giai.js', 'js/man-btc.js', 'js/man-lich.js', 'js/man-qt.js', 'js/man-dk.js', 'js/cong-khai.js', 'js/dang-ky.js', 'icon.svg', 'manifest.webmanifest'];
+const BAN = 'gd-web-2.11.0';
+const TEP = ['./','index.html','css/app.css','icon.svg','manifest.webmanifest','js/loi.js','js/dk.js','js/qt.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(BAN).then(c => c.addAll(TEP)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== BAN).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
